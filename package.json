@@ -1,0 +1,35 @@
+{
+  "name": "shopify-inventory-alerts",
+  "version": "1.0.0",
+  "description": "Shopify app for low stock alerts, inventory health monitoring, and restock predictions",
+  "type": "module",
+  "scripts": {
+    "dev": "remix vite:dev",
+    "build": "remix vite:build",
+    "start": "remix-serve ./build/server/index.js",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@remix-run/node": "^2",
+    "@remix-run/react": "^2",
+    "@remix-run/serve": "^2",
+    "@shopify/polaris": "^13",
+    "@shopify/polaris-icons": "^9",
+    "@shopify/shopify-api": "^11",
+    "better-sqlite3": "^11",
+    "isbot": "^4",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@remix-run/dev": "^2",
+    "@types/better-sqlite3": "^7",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5",
+    "vite": "^6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
